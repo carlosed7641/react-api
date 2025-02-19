@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.triangle {
+    @apply after:hidden md:after:block md:before:hidden after:absolute after:left-[45%] after:bottom-[-5.5px] after:border-l-[6px] after:border-r-[6px] after:border-t-[6px] after:border-t-zinc-800
+    before:absolute before:left-[26px] before:top-[-5.5px] before:border-l-[6px] before:border-r-[6px] before:border-b-[6px] before:border-b-zinc-800;
+}

@@ -1,0 +1,18 @@
+{
+  "todos": [
+    {
+      "id": "d1f3",
+      "title": "Beber jugo",
+      "description": "Beber jugo en la noche",
+      "completed": false,
+      "updatedAt": 1739983368152
+    },
+    {
+      "id": "864c",
+      "title": "Jugar fútbol",
+      "description": "Jugar en la cancha",
+      "completed": true,
+      "updatedAt": 1739983409565
+    }
+  ]
+}
